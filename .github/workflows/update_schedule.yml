@@ -1,0 +1,41 @@
+name: Update CGMH Schedule
+
+on:
+  schedule:
+    # 台灣時間 (UTC+8) 每天 06:30 與 12:30 自動更新
+    - cron: '30 22 * * *'
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run CGMH schedule scraper
+        run: python scraper.py
+
+      - name: Commit and push updated schedule
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/schedule.json
+          if git diff --staged --quiet; then
+            echo "門診資料無變動，略過 commit。"
+          else
+            git commit -m "chore: update CGMH schedule ($(TZ='Asia/Taipei' date +'%Y-%m-%d %H:%M'))"
+            git push
+          fi
