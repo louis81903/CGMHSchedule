@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T16:42:05+08:00",
-    "updated_display": "2026/12/31 16:42",
+    "updated_at": "2026-12-31T22:16:11+08:00",
+    "updated_display": "2026/12/31 22:16",
     "timezone": "Asia/Taipei",
     "total_records": 992,
     "departments": [
@@ -49,8 +49,9 @@
         "dept": "風免科",
         "branch": "土城醫院",
         "url": "https://register.cgmh.org.tw/Department/V/V1800A",
-        "ok": true,
-        "count": 102
+        "ok": false,
+        "count": 102,
+        "error": "找不到門診表格：土城醫院 風免科"
       },
       {
         "dept": "皮膚科",
@@ -236,7 +237,9 @@
       "doctor": "曾文逸",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/2/21800C"
     },
     {
@@ -487,9 +490,11 @@
       "session": "晚間",
       "code": "31656",
       "doctor": "江品萱",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
     },
     {
@@ -652,7 +657,9 @@
       "doctor": "林盈芳",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
     },
     {
@@ -784,7 +791,7 @@
       "status": "open",
       "substitute": null,
       "notes": [
-        "額滿"
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
     },
@@ -3034,8 +3041,8 @@
       "session": "下午",
       "code": "22699",
       "doctor": "呂昆霖",
-      "status": "open",
-      "substitute": null,
+      "status": "substitute",
+      "substitute": "翁培鈞",
       "notes": [
         "額滿"
       ],
@@ -5084,7 +5091,9 @@
       "doctor": "丁思文",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
     },
     {
@@ -5644,7 +5653,9 @@
       "doctor": "李美青",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
     },
     {
@@ -6202,7 +6213,9 @@
       "doctor": "詹天明",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
     },
     {
@@ -6466,7 +6479,9 @@
       "doctor": "林靜怡",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/2/23800A"
     },
     {
@@ -7748,8 +7763,8 @@
       "session": "上午",
       "code": "1Q410",
       "doctor": "翁培鈞",
-      "status": "open",
-      "substitute": null,
+      "status": "substitute",
+      "substitute": "陳萱齊",
       "notes": [
         "額滿"
       ],
