@@ -874,7 +874,7 @@
       records: [],
       dept: "風免科",
       tab: "byDate",
-      range: "week:0", // "today" | "week:0" | "week:1" | ...
+      range: "today", // "today" | "week:0" | "week:1" | ...
       weeks: [],
       branch: "ALL",
       session: "ALL",
@@ -1015,7 +1015,7 @@
       // 若目前選取的週次不存在，退回預設「這一周」
       const validKeys = new Set(["today", ...state.weeks.map(w => w.key)]);
       if (!validKeys.has(state.range)) {
-        state.range = "today";
+        state.range = state.weeks.length > 0 ? state.weeks[0].key : "today";
       }
 
       const buttons = [
