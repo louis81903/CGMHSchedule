@@ -1,566 +1,1036 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>長庚體系門診查詢</title>
-    <style>
-        body { 
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
-            padding: 15px; 
-            background: #f4f4f9; 
-            margin: 0;
-        }
-        .container { 
-            max-width: 800px; 
-            margin: auto; 
-            background: #fff; 
-            padding: 20px; 
-            border-radius: 10px; 
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-        h2 { text-align: center; color: #333; margin-top: 0; }
-        
-        .dept-tabs { 
-            display: flex; 
-            justify-content: center; 
-            gap: 15px; 
-            margin-bottom: 20px; 
-        }
-        .dept-btn { 
-            padding: 10px 30px; 
-            border: 2px solid #0056b3; 
-            background: #fff; 
-            color: #0056b3; 
-            border-radius: 25px; 
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer; 
-            transition: all 0.3s ease;
-        }
-        .dept-btn.active { 
-            background: #0056b3; 
-            color: #fff; 
-        }
-        
-        .filters { 
-            display: flex; 
-            flex-wrap: wrap;
-            gap: 10px; 
-            margin-bottom: 20px; 
-            background: #e9ecef;
-            padding: 15px;
-            border-radius: 8px;
-        }
-        select { 
-            flex: 1;
-            min-width: 120px;
-            padding: 10px; 
-            border-radius: 5px; 
-            border: 1px solid #ccc; 
-            font-size: 16px; 
-            background-color: white;
-            outline: none;
-        }
-        
-        table { width: 100%; border-collapse: collapse; }
-        th, td { padding: 10px; border: 1px solid #ddd; text-align: center; font-size: 15px; }
-        th { background: #0056b3; color: white; white-space: nowrap;}
-        tr:nth-child(even) { background-color: #f8f9fa; }
-        
-        .doctors-cell { text-align: left; font-weight: bold; color: #2c3e50; line-height: 1.6; }
-        .doctor-note { color: #d9534f; font-size: 0.85em; font-weight: normal; }
-        .no-data { text-align: center; padding: 30px; color: #777; font-style: italic; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>長庚體系門診即時查詢</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --primary: #1b4965;
+      --primary-light: #e8f1f5;
+      --accent: #2d6a4f;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --open-bg: #eef6ff;
+      --open-text: #1e40af;
+      --open-border: #bfdbfe;
+      --cancel-bg: #fef2f2;
+      --cancel-text: #b91c1c;
+      --cancel-border: #fecaca;
+      --sub-bg: #fff7ed;
+      --sub-text: #c2410c;
+      --sub-border: #fed7aa;
+      --today-bg: #ecfdf5;
+      --today-border: #10b981;
+      --radius: 12px;
+      --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: linear-gradient(135deg, #163a52 0%, #1b4965 100%);
+      color: #ffffff;
+      padding: 20px 16px 18px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .update-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+    }
+
+    .dept-bar {
+      display: flex;
+      gap: 8px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+
+    .dept-btn {
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .dept-btn.active {
+      background: #ffffff;
+      color: var(--primary);
+      border-color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    main {
+      padding: 16px 0 40px;
+    }
+
+    /* 主分頁切換 */
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--surface);
+      padding: 6px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 10px 12px;
+      border-radius: 9px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* 篩選卡片 */
+    .filter-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .range-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: #f9fafb;
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pill-btn.active {
+      background: var(--primary-light);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+      align-items: end;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .field select,
+    .field input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    .filter-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.83rem;
+    }
+
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text);
+      user-select: none;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    /* 日期卡片 */
+    .date-group {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .date-group.is-today {
+      border: 2px solid var(--today-border);
+    }
+
+    .date-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 15px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      font-weight: 700;
+    }
+
+    .date-group.is-today .date-header {
+      background: var(--today-bg);
+      color: #065f46;
+    }
+
+    .today-tag {
+      display: inline-block;
+      background: #10b981;
+      color: #ffffff;
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .date-count {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .branch-block {
+      padding: 12px 15px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .branch-block:last-child {
+      border-bottom: none;
+    }
+
+    .branch-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .source-link {
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .source-link:hover {
+      text-decoration: underline;
+      color: var(--primary);
+    }
+
+    .session-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .session-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .session-label {
+      flex: 0 0 44px;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 0;
+      border-radius: 6px;
+      background: #eef2f7;
+      color: #334155;
+      margin-top: 2px;
+    }
+
+    .doc-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .doc-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+
+    .doc-chip:hover {
+      transform: translateY(-1px);
+    }
+
+    .doc-chip.open {
+      background: var(--open-bg);
+      color: var(--open-text);
+      border-color: var(--open-border);
+    }
+
+    .doc-chip.cancelled {
+      background: var(--cancel-bg);
+      color: var(--cancel-text);
+      border-color: var(--cancel-border);
+    }
+
+    .doc-chip.cancelled .doc-name {
+      text-decoration: line-through;
+    }
+
+    .doc-chip.substitute {
+      background: var(--sub-bg);
+      color: var(--sub-text);
+      border-color: var(--sub-border);
+    }
+
+    .status-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    .doc-chip.cancelled .status-badge {
+      background: #dc2626;
+      color: #ffffff;
+    }
+
+    .doc-chip.substitute .status-badge {
+      background: #ea580c;
+      color: #ffffff;
+    }
+
+    .note-tag {
+      font-size: 0.72rem;
+      color: #475569;
+      background: rgba(255, 255, 255, 0.75);
+      padding: 0 4px;
+      border-radius: 4px;
+    }
+
+    /* 醫師視角 KPI 與列表 */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 12px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .kpi-value {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .kpi-card.kpi-cancel .kpi-value { color: var(--cancel-text); }
+    .kpi-card.kpi-sub .kpi-value { color: var(--sub-text); }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .doctor-table-wrap {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow-x: auto;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #1b4965;
+      color: #ffffff;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    tr.row-today {
+      background: var(--today-bg);
+    }
+
+    tr.row-cancelled {
+      background: #fff5f5;
+    }
+
+    tr.row-substitute {
+      background: #fffaf0;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--muted);
+      box-shadow: var(--shadow);
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 640px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      h1 { font-size: 1.18rem; }
+      th, td { padding: 8px 9px; font-size: 0.85rem; }
+    }
+  </style>
 </head>
 <body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <h1>長庚體系門診即時查詢</h1>
+        <div class="update-badge" id="updateBadge">載入資料中...</div>
+      </div>
+      <div class="dept-bar" id="deptBar">
+        <button class="dept-btn active" data-dept="風免科">風免科</button>
+        <button class="dept-btn" data-dept="皮膚科">皮膚科</button>
+      </div>
+    </div>
+  </header>
 
-<div class="container">
-    <h2>長庚體系門診查詢系統</h2>
-    
-    <div class="dept-tabs">
-        <button class="dept-btn active" id="btn-風免科" onclick="switchDept('風免科')">風免科</button>
-        <button class="dept-btn" id="btn-皮膚科" onclick="switchDept('皮膚科')">皮膚科</button>
+  <main class="container">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="byDate">依日期查診</button>
+      <button class="tab-btn" data-tab="byDoctor">依醫師查診</button>
     </div>
 
-    <div class="filters">
-        <select id="branchFilter" onchange="renderTable()">
-            <option value="all">所有院區</option>
-            <option value="基隆長庚">基隆長庚</option>
-            <option value="台北長庚">台北長庚</option>
-            <option value="林口長庚">林口長庚</option>
-            <option value="桃園長庚">桃園長庚</option>
-            <option value="土城醫院">土城醫院</option>
-        </select>
-        <select id="dayFilter" onchange="renderTable()">
-            <option value="all">所有星期</option>
-            <option value="星期一">星期一</option>
-            <option value="星期二">星期二</option>
-            <option value="星期三">星期三</option>
-            <option value="星期四">星期四</option>
-            <option value="星期五">星期五</option>
-            <option value="星期六">星期六</option>
-        </select>
-        <select id="doctorFilter" onchange="renderTable()">
-            <option value="all">所有醫師</option>
-        </select>
-    </div>
+    <!-- 分頁一：依日期查診 -->
+    <section id="tabByDate">
+      <div class="filter-card">
+        <div class="range-pills" id="rangePills">
+          <button class="pill-btn" data-range="today">今天</button>
+          <button class="pill-btn" data-range="tomorrow">明天</button>
+          <button class="pill-btn active" data-range="week">未來 7 天</button>
+          <button class="pill-btn" data-range="all">全部（約 1 個月）</button>
+        </div>
 
-    <table id="scheduleTable">
-        <thead>
-            <tr>
-                <th width="15%">星期</th>
-                <th width="20%">院區</th>
-                <th width="15%">時段</th>
-                <th width="50%">醫師名單</th>
-            </tr>
-        </thead>
-        <tbody id="tableBody"></tbody>
-    </table>
-</div>
+        <div class="filter-grid">
+          <div class="field">
+            <label for="branchFilter">院區</label>
+            <select id="branchFilter">
+              <option value="ALL">所有院區</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sessionFilter">時段</label>
+            <select id="sessionFilter">
+              <option value="ALL">全部時段</option>
+              <option value="上午">上午</option>
+              <option value="下午">下午</option>
+              <option value="晚間">晚間</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="doctorSearch">快速搜尋醫師</label>
+            <input id="doctorSearch" type="text" placeholder="輸入醫師姓名..." />
+          </div>
+        </div>
 
-<script>
-    let currentDept = '風免科';
-    
-    const scheduleData = [
-        // =========== 風免科 (保留原始資料) ===========
-        { dept: "風免科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "余光輝", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "陳孟萱", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期一", time: "下午", doctor: "詹天明", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期一", time: "下午", doctor: "羅淑芬", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期二", time: "上午", doctor: "陳彥輔", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期二", time: "上午", doctor: "吳詹永嬌", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期二", time: "下午", doctor: "陳彥輔", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期二", time: "下午", doctor: "蕭朝陽", note: "雙週" },
-        { dept: "風免科", branch: "台北長庚", day: "星期三", time: "上午", doctor: "曾文逸", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期三", time: "上午", doctor: "謝孟儒", note: "雙週" },
-        { dept: "風免科", branch: "台北長庚", day: "星期三", time: "下午", doctor: "賴振宏", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期四", time: "上午", doctor: "蕭朝陽", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期四", time: "上午", doctor: "楊曜嘉", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "蔡秉翰", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "蔡昀臻", note: "雙週" },
-        { dept: "風免科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "謝孟儒", note: "單週" },
-        { dept: "風免科", branch: "台北長庚", day: "星期五", time: "上午", doctor: "郭昶甫", note: "雙週" },
-        { dept: "風免科", branch: "台北長庚", day: "星期五", time: "上午", doctor: "蕭朝陽", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期五", time: "上午", doctor: "蔡昀臻", note: "單週" },
-        { dept: "風免科", branch: "台北長庚", day: "星期五", time: "下午", doctor: "賴振宏", note: "" },
-        { dept: "風免科", branch: "台北長庚", day: "星期五", time: "下午", doctor: "黃思偉", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "蔡秉翰", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "謝臻怡", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "劉烈邦", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "蔡秉翰", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "蕭朝陽", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "蔡昀臻", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "曾文逸", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "陳基益", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "黃思偉", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "詹天明", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "李蒔青", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "謝孟儒", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "方耀凡", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "郭昶甫", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "陳基益", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "陳彥輔", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "余光輝", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "張哲慈", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "陳彥輔", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "詹天明", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "楊宗翰", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "方耀凡", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "黃思偉", note: "雙週" },
-        { dept: "風免科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "蔡昀臻", note: "單週" },
-        { dept: "風免科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "賴振宏", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "方耀凡", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "余光輝", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "賴振宏", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "陳彥輔", note: "雙週" },
-        { dept: "風免科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "詹天明", note: "" },
-        { dept: "風免科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "張哲慈", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期一", time: "上午", doctor: "宋昭榕", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期一", time: "上午", doctor: "謝孟儒", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期一", time: "上午", doctor: "陳基益", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期一", time: "下午", doctor: "洪郁祺", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期一", time: "下午", doctor: "謝孟儒", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期一", time: "下午", doctor: "陳彥輔", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期二", time: "上午", doctor: "蔡昀臻", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期二", time: "上午", doctor: "方耀凡", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期二", time: "下午", doctor: "蕭朝陽", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期二", time: "下午", doctor: "張哲慈", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期二", time: "下午", doctor: "余光輝", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期三", time: "上午", doctor: "趙祥元", note: "單週" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期三", time: "上午", doctor: "楊曜嘉", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期三", time: "上午", doctor: "陳彥輔", note: "雙週" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期三", time: "上午", doctor: "詹天明", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期三", time: "下午", doctor: "蔡侑桓", note: "雙週" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期三", time: "下午", doctor: "蕭朝陽", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期三", time: "下午", doctor: "黃思偉", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期四", time: "上午", doctor: "張哲慈", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期四", time: "下午", doctor: "吳聲旻", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期四", time: "下午", doctor: "李蒔青", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期四", time: "下午", doctor: "吳詹永嬌", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期五", time: "上午", doctor: "李英誠", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期五", time: "上午", doctor: "趙祥元", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期五", time: "下午", doctor: "方耀凡", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期六", time: "上午", doctor: "蔡昀臻", note: "" },
-        { dept: "風免科", branch: "桃園長庚", day: "星期六", time: "上午", doctor: "張哲慈", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期一", time: "上午", doctor: "黃思偉", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期一", time: "上午", doctor: "李蒔青", note: "單週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期一", time: "下午", doctor: "黃思偉", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期一", time: "夜診", doctor: "趙祥元", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期二", time: "上午", doctor: "楊曜嘉", note: "雙週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期二", time: "上午", doctor: "詹天明", note: "單週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期二", time: "下午", doctor: "趙祥元", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期二", time: "夜診", doctor: "趙祥元", note: "單週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期三", time: "上午", doctor: "劉烈邦", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期四", time: "上午", doctor: "趙祥元", note: "雙週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期四", time: "上午", doctor: "謝孟儒", note: "單週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期四", time: "上午", doctor: "蔡秉翰", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期四", time: "下午", doctor: "趙祥元", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期四", time: "下午", doctor: "劉烈邦", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期四", time: "夜診", doctor: "蕭朝陽", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期五", time: "下午", doctor: "楊曜嘉", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期五", time: "下午", doctor: "謝孟儒", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期五", time: "下午", doctor: "蔡秉翰", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期六", time: "上午", doctor: "蕭朝陽", note: "雙週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期六", time: "上午", doctor: "謝臻怡", note: "第1週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期六", time: "上午", doctor: "李蒔青", note: "" },
-        { dept: "風免科", branch: "土城醫院", day: "星期六", time: "下午", doctor: "楊曜嘉", note: "單週" },
-        { dept: "風免科", branch: "土城醫院", day: "星期六", time: "下午", doctor: "蕭朝陽", note: "雙週" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期一", time: "上午", doctor: "曾文逸", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期一", time: "下午", doctor: "吳詹永嬌", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期一", time: "下午", doctor: "曾文逸", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期一", time: "夜診", doctor: "吳詹永嬌", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期二", time: "下午", doctor: "羅緯麟", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期二", time: "夜診", doctor: "羅緯麟", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期三", time: "上午", doctor: "吳詹永嬌", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期三", time: "下午", doctor: "吳詹永嬌", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期四", time: "下午", doctor: "曾文逸", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期四", time: "夜診", doctor: "曾文逸", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期五", time: "上午", doctor: "羅緯麟", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期五", time: "上午", doctor: "吳詹永嬌", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期五", time: "下午", doctor: "羅緯麟", note: "" },
-        { dept: "風免科", branch: "基隆長庚", day: "星期六", time: "上午", doctor: "羅緯麟", note: "" },
+        <div class="filter-footer">
+          <label class="toggle-label">
+            <input type="checkbox" id="hideCancelled" />
+            隱藏停診醫師
+          </label>
+          <div class="legend">
+            <span><i class="legend-dot" style="background:#2563eb;"></i>正常開診（含額滿）</span>
+            <span><i class="legend-dot" style="background:#dc2626;"></i>停診</span>
+            <span><i class="legend-dot" style="background:#ea580c;"></i>代診</span>
+          </div>
+        </div>
+      </div>
 
-        // =========== 皮膚科 (更新自截圖) ===========
-        // 台北長庚
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "吳吉妮", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "張曜宇", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "盧俊瑋", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "紀景琪", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "莊雅慧", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "上午", doctor: "洪宏翔", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "下午", doctor: "楊世鈞", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "下午", doctor: "林靜怡", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "下午", doctor: "葛宗昀", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "下午", doctor: "黃昭瑜", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "夜診", doctor: "楊靜宜", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期一", time: "夜診", doctor: "王芳穎", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "上午", doctor: "李華恩", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "上午", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "上午", doctor: "胡倩婷", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "上午", doctor: "何信君", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "上午", doctor: "官裕宗", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "下午", doctor: "林盈芳", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "下午", doctor: "黃毓惠", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "下午", doctor: "張雅菁", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "下午", doctor: "何信君", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期二", time: "夜診", doctor: "王芳穎", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "上午", doctor: "吳吉妮", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "上午", doctor: "張學倫", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "上午", doctor: "林靜怡", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "上午", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "上午", doctor: "洪宏翔", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "下午", doctor: "鄭椿昱", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "下午", doctor: "李華恩", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "下午", doctor: "鐘文宏", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "下午", doctor: "施一新", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "下午", doctor: "王芳穎", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "夜診", doctor: "黃耀立", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期三", time: "夜診", doctor: "盧俊瑋", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "上午", doctor: "李美青", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "上午", doctor: "黃毓惠", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "上午", doctor: "孫培倫", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "上午", doctor: "官裕宗", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "紀敏慧", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "楊靜宜", note: "單週" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "張學倫", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "下午", doctor: "陳冠伃", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "夜診", doctor: "黃毓惠", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期四", time: "夜診", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "上午", doctor: "鐘文宏", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "上午", doctor: "莊雅慧", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "上午", doctor: "張雅菁", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "上午", doctor: "丁思文", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "下午", doctor: "陳俊賓", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "下午", doctor: "盧俊瑋", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "下午", doctor: "林靜怡", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "夜診", doctor: "陳建勳", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期五", time: "夜診", doctor: "黃昭瑜", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期六", time: "上午", doctor: "吳明穎", note: "" },
-        { dept: "皮膚科", branch: "台北長庚", day: "星期六", time: "下午", doctor: "王芳穎", note: "" },
+      <div id="dateResults"></div>
+    </section>
 
-        // 林口長庚
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "李華恩", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "黃毓惠", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "莊雅慧", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "上午", doctor: "黃俊憲", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "鐘文宏", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "張雅菁", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "陳冠伃", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "吳明穎", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "下午", doctor: "孫培倫", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期一", time: "夜診", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "張曜宇", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "林靜怡", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "紀景琪", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "葛宗昀", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "黃昭瑜", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "上午", doctor: "林千又", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "吳吉妮", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "紀敏慧", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "陳俊賓", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "呂賴穎", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "葛宗昀", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "下午", doctor: "黃昭瑜", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期二", time: "夜診", doctor: "吳明穎", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "黃毓惠", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "盧俊瑋", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "張雅菁", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "上午", doctor: "孫培倫", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "陳俊賓", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "陳冠伃", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "吳明穎", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "黃易欣", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "施欣妤", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期三", time: "下午", doctor: "林瀚文", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "陳俊賓", note: "單週" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "鐘文宏", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "莊雅慧", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "洪宏翔", note: "雙週" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "上午", doctor: "吳明穎", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "吳吉妮", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "盧俊瑋", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "莊雅慧", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "王芳穎", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "下午", doctor: "林千又", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期四", time: "夜診", doctor: "江品萱", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "吳吉妮", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "張曜宇", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "紀敏慧", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "李華恩", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "上午", doctor: "紀景琪", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "鐘文宏", note: "自費" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "張曜宇", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "黃毓惠", note: "單週" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "葛宗昀", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "林千又", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "下午", doctor: "孫培倫", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期五", time: "夜診", doctor: "葛宗昀", note: "" },
-        { dept: "皮膚科", branch: "林口長庚", day: "星期六", time: "下午", doctor: "李書豪", note: "" },
+    <!-- 分頁二：依醫師查診 -->
+    <section id="tabByDoctor" class="hidden">
+      <div class="filter-card">
+        <div class="filter-grid">
+          <div class="field">
+            <label for="doctorSelect">選擇醫師（可點選或輸入篩選）</label>
+            <select id="doctorSelect"></select>
+          </div>
+          <div class="field">
+            <label for="doctorQuickInput">篩選醫師清單</label>
+            <input id="doctorQuickInput" type="text" placeholder="輸入姓名關鍵字..." />
+          </div>
+          <div class="field">
+            <label for="doctorBranchFilter">限看院區</label>
+            <select id="doctorBranchFilter">
+              <option value="ALL">所有院區</option>
+            </select>
+          </div>
+        </div>
+      </div>
 
-        // 桃園長庚
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期一", time: "上午", doctor: "黃易欣", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期一", time: "下午", doctor: "黃俊憲", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期一", time: "下午", doctor: "林千又", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期一", time: "下午", doctor: "張學倫", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期一", time: "夜診", doctor: "蔡宗甫", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期一", time: "夜診", doctor: "李書豪", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期二", time: "上午", doctor: "李書豪", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期二", time: "上午", doctor: "林盈芳", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期二", time: "下午", doctor: "鄭椿昱", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期二", time: "下午", doctor: "李美青", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期二", time: "夜診", doctor: "黃俊憲", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期二", time: "夜診", doctor: "葛宗昀", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期三", time: "上午", doctor: "黃易欣", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期三", time: "上午", doctor: "林盈芳", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期三", time: "下午", doctor: "呂賴穎", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期三", time: "下午", doctor: "林盈芳", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期三", time: "下午", doctor: "胡倩婷", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期三", time: "夜診", doctor: "陳俊賓", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期三", time: "夜診", doctor: "林盈芳", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期四", time: "上午", doctor: "鄭椿昱", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期四", time: "上午", doctor: "黃易欣", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期四", time: "上午", doctor: "林盈芳", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期四", time: "下午", doctor: "鄭椿昱", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期四", time: "夜診", doctor: "王芳穎", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期四", time: "夜診", doctor: "黃耀立", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期五", time: "上午", doctor: "鄭椿昱", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期五", time: "上午", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期五", time: "下午", doctor: "張學倫", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期五", time: "夜診", doctor: "黃易欣", note: "雙週" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期五", time: "夜診", doctor: "紀敏慧", note: "單週" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期五", time: "夜診", doctor: "鄭椿昱", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期六", time: "上午", doctor: "葛宗昀", note: "" },
-        { dept: "皮膚科", branch: "桃園長庚", day: "星期六", time: "下午", doctor: "魏嘉宏", note: "" },
+      <div id="doctorKpis" class="kpi-grid hidden"></div>
+      <div id="doctorResults"></div>
+    </section>
+  </main>
 
-        // 基隆長庚
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期一", time: "上午", doctor: "翁培鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期一", time: "上午", doctor: "陳俊賓", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期一", time: "上午", doctor: "紀敏慧", note: "雙週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期一", time: "下午", doctor: "呂昆霖", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期一", time: "下午", doctor: "何信君", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期一", time: "夜診", doctor: "廖靜瑜", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期二", time: "上午", doctor: "呂昆霖", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期二", time: "上午", doctor: "楊世鈞", note: "第1.3.5週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期二", time: "上午", doctor: "洪宏翔", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期二", time: "下午", doctor: "呂昆霖", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期二", time: "下午", doctor: "鐘文宏", note: "14:00" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期二", time: "下午", doctor: "施一新", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期三", time: "上午", doctor: "楊世鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期三", time: "下午", doctor: "廖靜瑜", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期三", time: "下午", doctor: "張學倫", note: "第4週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "上午", doctor: "呂昆霖", note: "單週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "上午", doctor: "許仲瑤", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "上午", doctor: "洪宏翔", note: "單週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "上午", doctor: "陳俊賓", note: "雙週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "上午", doctor: "林靜怡", note: "雙週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "下午", doctor: "翁培鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "下午", doctor: "呂昆霖", note: "單週" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "下午", doctor: "何信君", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期四", time: "夜診", doctor: "翁培鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期五", time: "上午", doctor: "翁培鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期五", time: "上午", doctor: "洪宏翔", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期五", time: "上午", doctor: "何信君", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期五", time: "下午", doctor: "翁培鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期五", time: "下午", doctor: "楊世鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期五", time: "下午", doctor: "施一新", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期六", time: "上午", doctor: "翁培鈞", note: "" },
-        { dept: "皮膚科", branch: "基隆長庚", day: "星期六", time: "上午", doctor: "楊世鈞", note: "" },
-
-        // 土城醫院
-        { dept: "皮膚科", branch: "土城醫院", day: "星期一", time: "上午", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期一", time: "上午", doctor: "呂賴穎", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期一", time: "下午", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期一", time: "下午", doctor: "丁思文", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期一", time: "下午", doctor: "張曜宇", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期一", time: "夜診", doctor: "黃易欣", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期一", time: "夜診", doctor: "呂賴穎", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "上午", doctor: "黃俊憲", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "上午", doctor: "胡志宇", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "下午", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "下午", doctor: "黃俊憲", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "下午", doctor: "丁思文", note: "雙週" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "下午", doctor: "楊靜宜", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "夜診", doctor: "楊靜宜", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期二", time: "夜診", doctor: "高珮容", note: "雙週" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期三", time: "上午", doctor: "江品萱", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期三", time: "下午", doctor: "李書豪", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期三", time: "下午", doctor: "江品萱", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期三", time: "下午", doctor: "丁思文", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期三", time: "夜診", doctor: "李書豪", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期三", time: "夜診", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期四", time: "上午", doctor: "高珮容", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期四", time: "上午", doctor: "江品萱", note: "單週" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期四", time: "上午", doctor: "楊靜宜", note: "雙週" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期四", time: "下午", doctor: "黃俊憲", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期四", time: "下午", doctor: "丁思文", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期四", time: "夜診", doctor: "黃俊憲", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期五", time: "上午", doctor: "李書豪", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期五", time: "上午", doctor: "張學倫", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期五", time: "下午", doctor: "李書豪", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期五", time: "下午", doctor: "江品萱", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期五", time: "下午", doctor: "楊靜宜", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期五", time: "夜診", doctor: "江品萱", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期五", time: "夜診", doctor: "楊靜宜", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期六", time: "上午", doctor: "李書豪", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期六", time: "上午", doctor: "楊靜宜", note: "" },
-        { dept: "皮膚科", branch: "土城醫院", day: "星期六", time: "下午", doctor: "吳明穎", note: "" }
-    ];
-
-    window.switchDept = function(dept) {
-        currentDept = dept;
-        document.querySelectorAll('.dept-btn').forEach(btn => {
-            if (btn.id === 'btn-' + dept) {
-                btn.classList.add('active');
-            } else {
-                btn.classList.remove('active');
-            }
-        });
-        updateDoctorOptions();
-        renderTable();
+  <script>
+    const state = {
+      meta: null,
+      records: [],
+      dept: "風免科",
+      tab: "byDate",
+      range: "week",
+      branch: "ALL",
+      session: "ALL",
+      search: "",
+      hideCancelled: false,
+      selectedDoctor: "",
+      doctorFilterText: "",
+      doctorBranch: "ALL",
     };
 
-    function updateDoctorOptions() {
-        const select = document.getElementById('doctorFilter');
-        select.value = 'all'; 
-        select.innerHTML = '<option value="all">所有醫師</option>';
-        const docs = [...new Set(scheduleData.filter(i => i.dept === currentDept).map(i => i.doctor))].sort();
-        docs.forEach(doc => { 
-            if(!doc.includes('教學') && !doc.includes('醫師輪看診')) {
-                select.innerHTML += `<option value="${doc}">${doc}</option>`; 
-            }
-        });
+    const BRANCH_ORDER = ["基隆長庚", "台北長庚", "林口長庚", "桃園長庚", "土城醫院"];
+    const SESSION_ORDER = ["上午", "下午", "晚間"];
+
+    function getTaipeiTodayISO(offsetDays = 0) {
+      const now = new Date();
+      const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+      const taipei = new Date(utcMs + 8 * 3600000 + offsetDays * 86400000);
+      const y = taipei.getFullYear();
+      const m = String(taipei.getMonth() + 1).padStart(2, "0");
+      const d = String(taipei.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
     }
 
-    function renderTable() {
-        const bVal = document.getElementById('branchFilter').value;
-        const dVal = document.getElementById('dayFilter').value;
-        const docVal = document.getElementById('doctorFilter').value;
-        
-        const filteredData = scheduleData.filter(item => {
-            return item.dept === currentDept && 
-                   (bVal === 'all' || item.branch === bVal) && 
-                   (dVal === 'all' || item.day === dVal) && 
-                   (docVal === 'all' || item.doctor === docVal);
+    function formatDisplayDate(iso, weekday) {
+      const [, m, d] = iso.split("-");
+      return `${m}/${d}（${weekday}）`;
+    }
+
+    function getDeptRecords() {
+      const today = getTaipeiTodayISO(0);
+      return state.records.filter(r => r.dept === state.dept && r.date >= today);
+    }
+
+    function populateBranchSelects() {
+      const branches = (state.meta && state.meta.branches) || BRANCH_ORDER;
+      ["branchFilter", "doctorBranchFilter"].forEach(id => {
+        const el = document.getElementById(id);
+        const current = el.value;
+        el.innerHTML = '<option value="ALL">所有院區</option>';
+        branches.forEach(b => {
+          const opt = document.createElement("option");
+          opt.value = b;
+          opt.textContent = b;
+          el.appendChild(opt);
+        });
+        if ([...el.options].some(o => o.value === current)) {
+          el.value = current;
+        }
+      });
+    }
+
+    function populateDoctorSelect() {
+      const recs = getDeptRecords();
+      const names = [...new Set(recs.map(r => r.doctor))].sort((a, b) => a.localeCompare(b, "zh-Hant"));
+      const keyword = state.doctorFilterText.trim();
+      const filtered = keyword ? names.filter(n => n.includes(keyword)) : names;
+
+      const sel = document.getElementById("doctorSelect");
+      sel.innerHTML = "";
+      if (filtered.length === 0) {
+        const opt = document.createElement("option");
+        opt.value = "";
+        opt.textContent = "查無符合醫師";
+        sel.appendChild(opt);
+        state.selectedDoctor = "";
+        return;
+      }
+
+      filtered.forEach(name => {
+        const opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = name;
+        sel.appendChild(opt);
+      });
+
+      if (filtered.includes(state.selectedDoctor)) {
+        sel.value = state.selectedDoctor;
+      } else {
+        state.selectedDoctor = filtered[0];
+        sel.value = filtered[0];
+      }
+    }
+
+    function renderByDate() {
+      const container = document.getElementById("dateResults");
+      const today = getTaipeiTodayISO(0);
+      const tomorrow = getTaipeiTodayISO(1);
+      const weekEnd = getTaipeiTodayISO(6);
+
+      let list = getDeptRecords();
+      if (state.range === "today") {
+        list = list.filter(r => r.date === today);
+      } else if (state.range === "tomorrow") {
+        list = list.filter(r => r.date === tomorrow);
+      } else if (state.range === "week") {
+        list = list.filter(r => r.date >= today && r.date <= weekEnd);
+      }
+
+      if (state.branch !== "ALL") {
+        list = list.filter(r => r.branch === state.branch);
+      }
+      if (state.session !== "ALL") {
+        list = list.filter(r => r.session === state.session);
+      }
+      if (state.search.trim()) {
+        const kw = state.search.trim();
+        list = list.filter(r => r.doctor.includes(kw) || (r.substitute && r.substitute.includes(kw)));
+      }
+      if (state.hideCancelled) {
+        list = list.filter(r => r.status !== "cancelled");
+      }
+
+      if (list.length === 0) {
+        container.innerHTML = `<div class="empty-state">目前篩選條件下無門診資料。<br/>可試著切換「未來 7 天」或「全部（約 1 個月）」。</div>`;
+        return;
+      }
+
+      // 依日期分組
+      const byDate = new Map();
+      list.forEach(r => {
+        if (!byDate.has(r.date)) byDate.set(r.date, []);
+        byDate.get(r.date).push(r);
+      });
+
+      const htmlParts = [];
+      for (const [isoDate, items] of byDate.entries()) {
+        const isToday = isoDate === today;
+        const weekday = items[0].weekday;
+        const cancelCount = items.filter(i => i.status === "cancelled").length;
+        const subCount = items.filter(i => i.status === "substitute").length;
+        let summaryText = `${items.length} 診`;
+        if (cancelCount > 0) summaryText += `・${cancelCount} 停診`;
+        if (subCount > 0) summaryText += `・${subCount} 代診`;
+
+        // 依院區分組
+        const byBranch = new Map();
+        items.forEach(r => {
+          if (!byBranch.has(r.branch)) byBranch.set(r.branch, []);
+          byBranch.get(r.branch).push(r);
         });
 
-        const groupedMap = {};
-        filteredData.forEach(item => {
-            const key = `${item.day}|${item.branch}|${item.time}`;
-            if (!groupedMap[key]) {
-                groupedMap[key] = { day: item.day, branch: item.branch, time: item.time, doctors: [] };
-            }
-            let docName = item.doctor;
-            if (item.note) {
-                docName += `<span class="doctor-note">(${item.note})</span>`;
-            }
-            groupedMap[key].doctors.push(docName);
-        });
+        const branchHtml = [];
+        const sortedBranches = [...byBranch.keys()].sort(
+          (a, b) => BRANCH_ORDER.indexOf(a) - BRANCH_ORDER.indexOf(b)
+        );
 
-        const groupedArray = Object.values(groupedMap);
-        const dayOrder = { "星期一": 1, "星期二": 2, "星期三": 3, "星期四": 4, "星期五": 5, "星期六": 6 };
-        const branchOrder = { "基隆長庚": 1, "台北長庚": 2, "林口長庚": 3, "桃園長庚": 4, "土城醫院": 5 };
-        const timeOrder = { "上午": 1, "下午": 2, "夜診": 3 };
-        
-        groupedArray.sort((a, b) => {
-            if (dayOrder[a.day] !== dayOrder[b.day]) return dayOrder[a.day] - dayOrder[b.day];
-            if (branchOrder[a.branch] !== branchOrder[b.branch]) return branchOrder[a.branch] - branchOrder[b.branch];
-            return timeOrder[a.time] - timeOrder[b.time];
-        });
+        for (const branch of sortedBranches) {
+          const bItems = byBranch.get(branch);
+          const sourceUrl = bItems[0].source_url;
 
-        const tbody = document.getElementById('tableBody');
-        tbody.innerHTML = '';
-        
-        if (groupedArray.length === 0) {
-            tbody.innerHTML = '<tr><td colspan="4" class="no-data">查無符合條件的門診資料</td></tr>';
-            return;
+          const sessionRows = [];
+          for (const sess of SESSION_ORDER) {
+            const sItems = bItems.filter(i => i.session === sess);
+            if (sItems.length === 0) continue;
+
+            const chips = sItems.map(doc => {
+              let badge = "";
+              if (doc.status === "cancelled") {
+                badge = `<span class="status-badge">停診</span>`;
+              } else if (doc.status === "substitute") {
+                const subName = doc.substitute ? `${doc.substitute}代` : "代診";
+                badge = `<span class="status-badge">${subName}</span>`;
+              }
+              const noteHtml = (doc.notes || [])
+                .filter(n => n === "額滿" || n === "無視訊" || n === "自費")
+                .map(n => `<span class="note-tag">${n}</span>`)
+                .join("");
+
+              return `
+                <button class="doc-chip ${doc.status}" data-jump-doctor="${doc.doctor}" title="點擊查看 ${doc.doctor} 完整排班">
+                  <span class="doc-name">${doc.doctor}</span>
+                  ${badge}
+                  ${noteHtml}
+                </button>
+              `;
+            }).join("");
+
+            sessionRows.push(`
+              <div class="session-row">
+                <div class="session-label">${sess}</div>
+                <div class="doc-chips">${chips}</div>
+              </div>
+            `);
+          }
+
+          branchHtml.push(`
+            <div class="branch-block">
+              <div class="branch-title">
+                <span>${branch}</span>
+                <a class="source-link" href="${sourceUrl}" target="_blank" rel="noopener">官方掛號頁 ↗</a>
+              </div>
+              ${sessionRows.join("")}
+            </div>
+          `);
         }
 
-        groupedArray.forEach(item => {
-            tbody.innerHTML += `<tr>
-                <td>${item.day}</td>
-                <td>${item.branch}</td>
-                <td>${item.time}</td>
-                <td class="doctors-cell">${item.doctors.join('、')}</td>
-            </tr>`;
+        htmlParts.push(`
+          <div class="date-group ${isToday ? "is-today" : ""}">
+            <div class="date-header">
+              <div>
+                ${formatDisplayDate(isoDate, weekday)}
+                ${isToday ? '<span class="today-tag">今天</span>' : ""}
+              </div>
+              <div class="date-count">${summaryText}</div>
+            </div>
+            ${branchHtml.join("")}
+          </div>
+        `);
+      }
+
+      container.innerHTML = htmlParts.join("");
+
+      // 點擊任一醫師標籤，直接跳轉至「依醫師查診」分頁看該醫師整月排班
+      container.querySelectorAll("[data-jump-doctor]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedDoctor = btn.dataset.jumpDoctor;
+          state.doctorFilterText = "";
+          document.getElementById("doctorQuickInput").value = "";
+          switchTab("byDoctor");
         });
+      });
     }
 
-    try {
-        updateDoctorOptions();
-        renderTable();
-        
-        document.getElementById('branchFilter').addEventListener('change', renderTable);
-        document.getElementById('dayFilter').addEventListener('change', renderTable);
-        document.getElementById('doctorFilter').addEventListener('change', renderTable);
-    } catch (e) {
-        console.error("Initialization error:", e);
+    function renderByDoctor() {
+      const kpiEl = document.getElementById("doctorKpis");
+      const container = document.getElementById("doctorResults");
+      const docName = state.selectedDoctor;
+
+      if (!docName) {
+        kpiEl.classList.add("hidden");
+        container.innerHTML = `<div class="empty-state">請選擇一位醫師以查看未來一個月門診與請假狀態。</div>`;
+        return;
+      }
+
+      const today = getTaipeiTodayISO(0);
+      let list = getDeptRecords().filter(r => r.doctor === docName);
+      if (state.doctorBranch !== "ALL") {
+        list = list.filter(r => r.branch === state.doctorBranch);
+      }
+
+      const openCount = list.filter(r => r.status === "open").length;
+      const cancelCount = list.filter(r => r.status === "cancelled").length;
+      const subCount = list.filter(r => r.status === "substitute").length;
+      const branches = [...new Set(list.map(r => r.branch))];
+
+      kpiEl.classList.remove("hidden");
+      kpiEl.innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-value">${openCount}</div>
+          <div class="kpi-label">正常開診</div>
+        </div>
+        <div class="kpi-card kpi-cancel">
+          <div class="kpi-value">${cancelCount}</div>
+          <div class="kpi-label">停診次數</div>
+        </div>
+        <div class="kpi-card kpi-sub">
+          <div class="kpi-value">${subCount}</div>
+          <div class="kpi-label">代診次數</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">${branches.length}</div>
+          <div class="kpi-label">涵蓋院區</div>
+        </div>
+      `;
+
+      if (list.length === 0) {
+        container.innerHTML = `<div class="empty-state">${docName} 醫師在此篩選條件下無未來門診紀錄。</div>`;
+        return;
+      }
+
+      const rows = list.map(r => {
+        const isToday = r.date === today;
+        const rowClass = isToday
+          ? "row-today"
+          : r.status === "cancelled"
+          ? "row-cancelled"
+          : r.status === "substitute"
+          ? "row-substitute"
+          : "";
+
+        let statusHtml = `<span style="color:#1e40af;font-weight:700;">正常開診</span>`;
+        if (r.status === "cancelled") {
+          statusHtml = `<span style="color:#dc2626;font-weight:700;">停診</span>`;
+        } else if (r.status === "substitute") {
+          const subLabel = r.substitute ? `代診（${r.substitute} 代）` : "代診";
+          statusHtml = `<span style="color:#ea580c;font-weight:700;">${subLabel}</span>`;
+        }
+        const notes = (r.notes || []).join("、");
+
+        return `
+          <tr class="${rowClass}">
+            <td>${formatDisplayDate(r.date, r.weekday)}${isToday ? ' <span class="today-tag">今天</span>' : ""}</td>
+            <td>${r.branch}</td>
+            <td>${r.session}</td>
+            <td>${statusHtml}</td>
+            <td style="color:#6b7280;font-size:0.84rem;">${notes || "—"}</td>
+          </tr>
+        `;
+      }).join("");
+
+      container.innerHTML = `
+        <div class="doctor-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>日期</th>
+                <th>院區</th>
+                <th>時段</th>
+                <th>開診狀態</th>
+                <th>備註</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+      `;
     }
-</script>
+
+    function render() {
+      if (state.tab === "byDate") {
+        renderByDate();
+      } else {
+        populateDoctorSelect();
+        renderByDoctor();
+      }
+    }
+
+    function switchTab(tabName) {
+      state.tab = tabName;
+      document.querySelectorAll(".tab-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.tab === tabName);
+      });
+      document.getElementById("tabByDate").classList.toggle("hidden", tabName !== "byDate");
+      document.getElementById("tabByDoctor").classList.toggle("hidden", tabName !== "byDoctor");
+      render();
+    }
+
+    async function init() {
+      try {
+        // 加上時間戳避免瀏覽器快取舊 JSON
+        const res = await fetch(`data/schedule.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        state.meta = data.meta || {};
+        state.records = data.records || [];
+
+        const badge = document.getElementById("updateBadge");
+        if (state.meta.updated_display && state.records.length > 0) {
+          badge.textContent = `最後更新：${state.meta.updated_display}（台北時間）`;
+        } else {
+          badge.textContent = "尚未同步最新門診資料";
+        }
+
+        populateBranchSelects();
+        populateDoctorSelect();
+
+        if (state.records.length === 0) {
+          document.getElementById("dateResults").innerHTML = `
+            <div class="empty-state">
+              尚未載入門診資料。<br/>
+              請先至 GitHub 專案的 <strong>Actions → Update CGMH Schedule</strong> 手動點擊「Run workflow」執行第一次抓取。
+            </div>
+          `;
+          return;
+        }
+        render();
+      } catch (err) {
+        document.getElementById("updateBadge").textContent = "資料載入失敗";
+        document.getElementById("dateResults").innerHTML = `
+          <div class="empty-state">
+            無法讀取 <code>data/schedule.json</code>（${err.message}）。<br/>
+            請確認已部署至 GitHub Pages 或透過本機伺服器開啟。
+          </div>
+        `;
+      }
+    }
+
+    // 事件綁定
+    document.getElementById("deptBar").addEventListener("click", e => {
+      const btn = e.target.closest(".dept-btn");
+      if (!btn) return;
+      state.dept = btn.dataset.dept;
+      document.querySelectorAll(".dept-btn").forEach(b => b.classList.toggle("active", b === btn));
+      state.selectedDoctor = "";
+      populateDoctorSelect();
+      render();
+    });
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    document.getElementById("rangePills").addEventListener("click", e => {
+      const btn = e.target.closest(".pill-btn");
+      if (!btn) return;
+      state.range = btn.dataset.range;
+      document.querySelectorAll(".pill-btn").forEach(b => b.classList.toggle("active", b === btn));
+      renderByDate();
+    });
+
+    document.getElementById("branchFilter").addEventListener("change", e => {
+      state.branch = e.target.value;
+      renderByDate();
+    });
+
+    document.getElementById("sessionFilter").addEventListener("change", e => {
+      state.session = e.target.value;
+      renderByDate();
+    });
+
+    document.getElementById("doctorSearch").addEventListener("input", e => {
+      state.search = e.target.value;
+      renderByDate();
+    });
+
+    document.getElementById("hideCancelled").addEventListener("change", e => {
+      state.hideCancelled = e.target.checked;
+      renderByDate();
+    });
+
+    document.getElementById("doctorSelect").addEventListener("change", e => {
+      state.selectedDoctor = e.target.value;
+      renderByDoctor();
+    });
+
+    document.getElementById("doctorQuickInput").addEventListener("input", e => {
+      state.doctorFilterText = e.target.value;
+      populateDoctorSelect();
+      renderByDoctor();
+    });
+
+    document.getElementById("doctorBranchFilter").addEventListener("change", e => {
+      state.doctorBranch = e.target.value;
+      renderByDoctor();
+    });
+
+    init();
+  </script>
 </body>
 </html>

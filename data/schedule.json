@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "updated_at": "",
+    "updated_display": "尚未執行初次抓取",
+    "timezone": "Asia/Taipei",
+    "total_records": 0,
+    "departments": ["風免科", "皮膚科"],
+    "branches": ["基隆長庚", "台北長庚", "林口長庚", "桃園長庚", "土城醫院"],
+    "sources": []
+  },
+  "records": []
+}
