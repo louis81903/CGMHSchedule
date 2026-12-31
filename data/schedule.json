@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T22:22:21+08:00",
-    "updated_display": "2026/12/31 22:22",
+    "updated_at": "2026-12-31T22:47:48+08:00",
+    "updated_display": "2026/12/31 22:47",
     "timezone": "Asia/Taipei",
-    "total_records": 1324,
+    "total_records": 1651,
     "departments": [
       "風免科",
       "皮膚科"
@@ -11,12 +11,14 @@
     "branches": [
       "基隆長庚",
       "台北長庚",
+      "長庚診所",
       "林口長庚",
       "桃園長庚",
       "土城醫院"
     ],
     "sources": [
       {
+        "label": "基隆長庚 風免科",
         "dept": "風免科",
         "branch": "基隆長庚",
         "url": "https://register.cgmh.org.tw/Department/2/21800C",
@@ -24,6 +26,7 @@
         "count": 52
       },
       {
+        "label": "台北長庚 風免科",
         "dept": "風免科",
         "branch": "台北長庚",
         "url": "https://register.cgmh.org.tw/Department/1/11800A",
@@ -31,6 +34,7 @@
         "count": 86
       },
       {
+        "label": "林口長庚 風免科",
         "dept": "風免科",
         "branch": "林口長庚",
         "url": "https://register.cgmh.org.tw/Department/3/31800A",
@@ -38,6 +42,7 @@
         "count": 120
       },
       {
+        "label": "桃園長庚 風免科",
         "dept": "風免科",
         "branch": "桃園長庚",
         "url": "https://register.cgmh.org.tw/Department/5/51800A53V10B",
@@ -45,6 +50,7 @@
         "count": 113
       },
       {
+        "label": "土城醫院 風免科",
         "dept": "風免科",
         "branch": "土城醫院",
         "url": "https://register.cgmh.org.tw/Department/V/V1800A",
@@ -52,6 +58,7 @@
         "count": 102
       },
       {
+        "label": "基隆長庚 皮膚科",
         "dept": "皮膚科",
         "branch": "基隆長庚",
         "url": "https://register.cgmh.org.tw/Department/2/23800A",
@@ -59,6 +66,7 @@
         "count": 123
       },
       {
+        "label": "台北長庚 皮膚科",
         "dept": "皮膚科",
         "branch": "台北長庚",
         "url": "https://register.cgmh.org.tw/Department/1/13800A138A0A138B0A",
@@ -66,6 +74,7 @@
         "count": 246
       },
       {
+        "label": "林口長庚 皮膚科",
         "dept": "皮膚科",
         "branch": "林口長庚",
         "url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A",
@@ -73,6 +82,7 @@
         "count": 227
       },
       {
+        "label": "桃園長庚 皮膚科",
         "dept": "皮膚科",
         "branch": "桃園長庚",
         "url": "https://register.cgmh.org.tw/Department/5/53800A",
@@ -80,11 +90,28 @@
         "count": 120
       },
       {
+        "label": "土城醫院 皮膚科",
         "dept": "皮膚科",
         "branch": "土城醫院",
         "url": "https://register.cgmh.org.tw/Department/V/V3800A",
         "ok": true,
         "count": 135
+      },
+      {
+        "label": "桃園長庚 美容醫學中心（皮膚科）",
+        "dept": "皮膚科",
+        "branch": "桃園長庚",
+        "url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B",
+        "ok": true,
+        "count": 147
+      },
+      {
+        "label": "長庚診所 美容醫學門診（皮膚科）",
+        "dept": "皮膚科",
+        "branch": "長庚診所",
+        "url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A",
+        "ok": true,
+        "count": 180
       }
     ]
   },
@@ -513,6 +540,210 @@
       "date": "2026-12-31",
       "weekday": "四",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13320",
+      "doctor": "盧俊瑋",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "30541",
+      "doctor": "吳明穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33648",
+      "doctor": "鐘文宏",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10541",
@@ -767,6 +998,23 @@
     {
       "date": "2026-12-31",
       "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "18443",
+      "doctor": "吳吉妮",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -785,6 +1033,23 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "open",
@@ -793,6 +1058,23 @@
         "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "11656",
+      "doctor": "江品萱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2026-12-31",
@@ -905,6 +1187,40 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "23648",
+      "doctor": "鐘文宏",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "25110",
       "doctor": "黃耀立",
       "status": "open",
@@ -928,6 +1244,40 @@
         "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "35110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "超過掛號開放時間"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2026-12-31",
@@ -1139,6 +1489,86 @@
       "date": "2027-01-02",
       "weekday": "六",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27443",
+      "doctor": "楊靜宜",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "25110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "1Q607",
@@ -1195,6 +1625,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "12725",
+      "doctor": "莊雅慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "11022",
       "doctor": "葛宗昀",
       "status": "cancelled",
@@ -1216,6 +1678,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "13764",
+      "doctor": "黃毓惠",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-02",
@@ -1686,6 +2164,120 @@
     {
       "date": "2027-01-04",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13107",
+      "doctor": "林靜怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "10446",
+      "doctor": "黃昭瑜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33764",
+      "doctor": "黃毓惠",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "林口長庚",
       "session": "上午",
@@ -1905,6 +2497,22 @@
     {
       "date": "2027-01-04",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q607",
+      "doctor": "伍柏謙",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -1927,6 +2535,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q075",
+      "doctor": "林瀚文",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-04",
@@ -1973,6 +2597,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "21848",
+      "doctor": "呂賴穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "27066",
       "doctor": "張學倫",
       "status": "cancelled",
@@ -1992,6 +2632,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22725",
+      "doctor": "莊雅慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-04",
@@ -2046,6 +2702,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31420",
+      "doctor": "陳冠伃",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32419",
+      "doctor": "黃俊憲",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-04",
@@ -2512,6 +3200,119 @@
       "date": "2027-01-05",
       "weekday": "二",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "14008",
+      "doctor": "陳俊賓",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "21039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "18095",
@@ -2833,12 +3634,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "18094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "1Q311",
       "doctor": "顏如劭",
       "status": "open",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "15110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-05",
@@ -2865,6 +3698,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-05",
@@ -2908,6 +3757,56 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-05",
@@ -3394,6 +4293,102 @@
       "date": "2027-01-06",
       "weekday": "三",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12419",
+      "doctor": "黃俊憲",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "28443",
+      "doctor": "吳吉妮",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "35347",
+      "doctor": "李華恩",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38094",
+      "doctor": "鄭椿昱",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10055",
@@ -3615,6 +4610,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "open",
@@ -3634,6 +4645,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17443",
+      "doctor": "楊靜宜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-06",
@@ -3761,6 +4804,38 @@
     {
       "date": "2027-01-06",
       "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "下午",
@@ -3770,6 +4845,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "34008",
+      "doctor": "陳俊賓",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-06",
@@ -4267,6 +5374,198 @@
       "date": "2027-01-07",
       "weekday": "四",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13320",
+      "doctor": "盧俊瑋",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11022",
+      "doctor": "葛宗昀",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "30541",
+      "doctor": "吳明穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33648",
+      "doctor": "鐘文宏",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10541",
@@ -4513,6 +5812,22 @@
     {
       "date": "2027-01-07",
       "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "18443",
+      "doctor": "吳吉妮",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -4529,12 +5844,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "open",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "11656",
+      "doctor": "江品萱",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-07",
@@ -4642,6 +5989,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "23648",
+      "doctor": "鐘文宏",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "25110",
       "doctor": "黃耀立",
       "status": "open",
@@ -4661,6 +6040,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "35110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-07",
@@ -5120,6 +6531,104 @@
     {
       "date": "2027-01-08",
       "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "15110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "20852",
+      "doctor": "丁思文",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33107",
+      "doctor": "林靜怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
       "dept": "風免科",
       "branch": "林口長庚",
       "session": "上午",
@@ -5389,6 +6898,23 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "12596",
       "doctor": "李書豪",
       "status": "open",
@@ -5408,6 +6934,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q411",
+      "doctor": "蔡宗甫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-08",
@@ -5455,6 +6997,23 @@
       "weekday": "五",
       "dept": "皮膚科",
       "branch": "桃園長庚",
+      "session": "上午",
+      "code": "10446",
+      "doctor": "黃昭瑜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
       "session": "下午",
       "code": "27066",
       "doctor": "張學倫",
@@ -5486,6 +7045,23 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "25347",
+      "doctor": "李華恩",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "2Q411",
       "doctor": "蔡宗甫",
       "status": "open",
@@ -5500,6 +7076,22 @@
       "weekday": "五",
       "dept": "皮膚科",
       "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
       "session": "晚間",
       "code": "37066",
       "doctor": "張學倫",
@@ -5507,6 +7099,55 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "38094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-08",
@@ -5768,6 +7409,87 @@
       "date": "2027-01-09",
       "weekday": "六",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13950",
+      "doctor": "李美青",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27443",
+      "doctor": "楊靜宜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "25110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "1Q607",
@@ -5828,6 +7550,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "12725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "11022",
       "doctor": "葛宗昀",
       "status": "open",
@@ -5851,6 +7605,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "13764",
+      "doctor": "黃毓惠",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-09",
@@ -5918,7 +7688,9 @@
       "doctor": "吳明穎",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
     },
     {
@@ -6300,6 +8072,135 @@
     {
       "date": "2027-01-11",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13107",
+      "doctor": "林靜怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "10446",
+      "doctor": "黃昭瑜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "2Q228",
+      "doctor": "施欣妤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33764",
+      "doctor": "黃毓惠",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "林口長庚",
       "session": "上午",
@@ -6521,6 +8422,23 @@
     {
       "date": "2027-01-11",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q607",
+      "doctor": "伍柏謙",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -6545,6 +8463,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q075",
+      "doctor": "林瀚文",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-11",
@@ -6591,6 +8525,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "21848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "27066",
       "doctor": "張學倫",
       "status": "cancelled",
@@ -6610,6 +8560,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-11",
@@ -6664,6 +8630,39 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31420",
+      "doctor": "陳冠伃",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32419",
+      "doctor": "黃俊憲",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-11",
@@ -7133,6 +9132,120 @@
       "date": "2027-01-12",
       "weekday": "二",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "14008",
+      "doctor": "陳俊賓",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "21039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "18095",
@@ -7451,12 +9564,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "18094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "1Q311",
       "doctor": "顏如劭",
       "status": "open",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "15110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-12",
@@ -7485,6 +9630,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-12",
@@ -7528,6 +9689,56 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-12",
@@ -7659,10 +9870,12 @@
       "branch": "土城醫院",
       "session": "下午",
       "code": "22419",
-      "doctor": "黃俊憲自費",
+      "doctor": "黃俊憲",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "自費"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
     },
     {
@@ -8001,6 +10214,102 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/1/13800A138A0A138B0A"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12419",
+      "doctor": "黃俊憲",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "28443",
+      "doctor": "吳吉妮",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "35347",
+      "doctor": "李華恩",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
     },
     {
       "date": "2027-01-13",
@@ -8227,6 +10536,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "open",
@@ -8248,6 +10573,38 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17443",
+      "doctor": "楊靜宜",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-13",
@@ -8373,6 +10730,38 @@
     {
       "date": "2027-01-13",
       "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "下午",
@@ -8382,6 +10771,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "34008",
+      "doctor": "陳俊賓",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-13",
@@ -8852,6 +11273,199 @@
       "date": "2027-01-14",
       "weekday": "四",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13320",
+      "doctor": "盧俊瑋",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "30541",
+      "doctor": "吳明穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33648",
+      "doctor": "鐘文宏",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10541",
@@ -9094,6 +11708,22 @@
     {
       "date": "2027-01-14",
       "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "18443",
+      "doctor": "吳吉妮",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -9112,12 +11742,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "cancelled",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "11656",
+      "doctor": "江品萱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-14",
@@ -9223,6 +11885,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "23648",
+      "doctor": "鐘文宏",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "25110",
       "doctor": "黃耀立",
       "status": "open",
@@ -9242,6 +11936,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "35110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-14",
@@ -9691,6 +12417,103 @@
     {
       "date": "2027-01-15",
       "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "15110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "20852",
+      "doctor": "丁思文",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33107",
+      "doctor": "林靜怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
       "dept": "風免科",
       "branch": "林口長庚",
       "session": "上午",
@@ -9943,6 +12766,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "12596",
       "doctor": "李書豪",
       "status": "open",
@@ -9962,6 +12801,23 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q411",
+      "doctor": "蔡宗甫",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-15",
@@ -10007,6 +12863,23 @@
       "weekday": "五",
       "dept": "皮膚科",
       "branch": "桃園長庚",
+      "session": "上午",
+      "code": "10446",
+      "doctor": "黃昭瑜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
       "session": "下午",
       "code": "27066",
       "doctor": "張學倫",
@@ -10034,6 +12907,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "25347",
+      "doctor": "李華恩",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "2Q411",
       "doctor": "蔡宗甫",
       "status": "open",
@@ -10048,6 +12937,22 @@
       "weekday": "五",
       "dept": "皮膚科",
       "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
       "session": "晚間",
       "code": "37066",
       "doctor": "張學倫",
@@ -10055,6 +12960,54 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32596",
+      "doctor": "李書豪",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "38094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-15",
@@ -10306,6 +13259,87 @@
       "date": "2027-01-16",
       "weekday": "六",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27443",
+      "doctor": "楊靜宜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "25110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "1Q607",
@@ -10362,6 +13396,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "12725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "11022",
       "doctor": "葛宗昀",
       "status": "open",
@@ -10383,6 +13449,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "13764",
+      "doctor": "黃毓惠",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-16",
@@ -10841,6 +13923,118 @@
     {
       "date": "2027-01-18",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13107",
+      "doctor": "林靜怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "10446",
+      "doctor": "黃昭瑜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33764",
+      "doctor": "黃毓惠",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "林口長庚",
       "session": "上午",
@@ -11048,6 +14242,23 @@
     {
       "date": "2027-01-18",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q607",
+      "doctor": "伍柏謙",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -11070,6 +14281,23 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q075",
+      "doctor": "林瀚文",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-18",
@@ -11116,6 +14344,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "21848",
+      "doctor": "呂賴穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "27066",
       "doctor": "張學倫",
       "status": "open",
@@ -11137,6 +14381,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-18",
@@ -11191,6 +14451,38 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31420",
+      "doctor": "陳冠伃",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32419",
+      "doctor": "黃俊憲",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-18",
@@ -11637,6 +14929,120 @@
       "date": "2027-01-19",
       "weekday": "二",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "14008",
+      "doctor": "陳俊賓",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "21039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "18095",
@@ -11937,12 +15343,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "18094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "1Q311",
       "doctor": "顏如劭",
       "status": "open",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "15110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-19",
@@ -11971,6 +15409,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-19",
@@ -12012,6 +15466,56 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-19",
@@ -12486,6 +15990,102 @@
       "date": "2027-01-20",
       "weekday": "三",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12419",
+      "doctor": "黃俊憲",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "28443",
+      "doctor": "吳吉妮",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "35347",
+      "doctor": "李華恩",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38094",
+      "doctor": "鄭椿昱",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10055",
@@ -12689,6 +16289,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "open",
@@ -12708,6 +16324,39 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17443",
+      "doctor": "楊靜宜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-20",
@@ -12831,6 +16480,39 @@
     {
       "date": "2027-01-20",
       "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "下午",
@@ -12840,6 +16522,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "34008",
+      "doctor": "陳俊賓",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-20",
@@ -13319,6 +17033,199 @@
       "date": "2027-01-21",
       "weekday": "四",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13320",
+      "doctor": "盧俊瑋",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11022",
+      "doctor": "葛宗昀",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "30541",
+      "doctor": "吳明穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33648",
+      "doctor": "鐘文宏",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10541",
@@ -13553,6 +17460,22 @@
     {
       "date": "2027-01-21",
       "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "18443",
+      "doctor": "吳吉妮",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -13571,12 +17494,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "open",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "11656",
+      "doctor": "江品萱",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-21",
@@ -13679,6 +17634,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "23648",
+      "doctor": "鐘文宏",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "25110",
       "doctor": "黃耀立",
       "status": "open",
@@ -13698,6 +17685,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "35110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-21",
@@ -14135,6 +18154,103 @@
     {
       "date": "2027-01-22",
       "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "15110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "20852",
+      "doctor": "丁思文",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33107",
+      "doctor": "林靜怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
       "dept": "風免科",
       "branch": "林口長庚",
       "session": "上午",
@@ -14382,6 +18498,23 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "12596",
       "doctor": "李書豪",
       "status": "open",
@@ -14401,6 +18534,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q411",
+      "doctor": "蔡宗甫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-22",
@@ -14446,6 +18595,22 @@
       "weekday": "五",
       "dept": "皮膚科",
       "branch": "桃園長庚",
+      "session": "上午",
+      "code": "10446",
+      "doctor": "黃昭瑜",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
       "session": "下午",
       "code": "27066",
       "doctor": "張學倫",
@@ -14473,6 +18638,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "25347",
+      "doctor": "李華恩",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "2Q411",
       "doctor": "蔡宗甫",
       "status": "open",
@@ -14487,6 +18668,22 @@
       "weekday": "五",
       "dept": "皮膚科",
       "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
       "session": "晚間",
       "code": "37066",
       "doctor": "張學倫",
@@ -14494,6 +18691,55 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "五",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "38094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-22",
@@ -14737,6 +18983,87 @@
       "date": "2027-01-23",
       "weekday": "六",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27443",
+      "doctor": "楊靜宜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "25110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "1Q607",
@@ -14793,6 +19120,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "12725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "11022",
       "doctor": "葛宗昀",
       "status": "open",
@@ -14814,6 +19173,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "13764",
+      "doctor": "黃毓惠",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-23",
@@ -15257,6 +19632,134 @@
     {
       "date": "2027-01-25",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13107",
+      "doctor": "林靜怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "10446",
+      "doctor": "黃昭瑜",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "2Q228",
+      "doctor": "施欣妤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33764",
+      "doctor": "黃毓惠",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "林口長庚",
       "session": "上午",
@@ -15468,6 +19971,23 @@
     {
       "date": "2027-01-25",
       "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q607",
+      "doctor": "伍柏謙",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -15490,6 +20010,23 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q075",
+      "doctor": "林瀚文",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-25",
@@ -15536,6 +20073,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "21848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "27066",
       "doctor": "張學倫",
       "status": "open",
@@ -15555,6 +20108,22 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-25",
@@ -15609,6 +20178,39 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31420",
+      "doctor": "陳冠伃",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "一",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32419",
+      "doctor": "黃俊憲",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-25",
@@ -16066,6 +20668,119 @@
       "date": "2027-01-26",
       "weekday": "二",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "14008",
+      "doctor": "陳俊賓",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "21039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "18095",
@@ -16376,12 +21091,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "18094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "1Q311",
       "doctor": "顏如劭",
       "status": "open",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "15110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-26",
@@ -16410,6 +21157,22 @@
         "額滿"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28095",
+      "doctor": "張曜宇",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-26",
@@ -16449,6 +21212,56 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "2Q311",
+      "doctor": "顏如劭",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "32596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "無視訊"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "二",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-26",
@@ -16576,10 +21389,12 @@
       "branch": "土城醫院",
       "session": "下午",
       "code": "22419",
-      "doctor": "黃俊憲自費",
+      "doctor": "黃俊憲",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "自費"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
     },
     {
@@ -16938,6 +21753,102 @@
       "date": "2027-01-27",
       "weekday": "三",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "12419",
+      "doctor": "黃俊憲",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "28443",
+      "doctor": "吳吉妮",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "35347",
+      "doctor": "李華恩",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "38094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10055",
@@ -17147,6 +22058,22 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "cancelled",
@@ -17166,6 +22093,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17443",
+      "doctor": "楊靜宜",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-27",
@@ -17289,6 +22248,39 @@
     {
       "date": "2027-01-27",
       "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "下午",
@@ -17298,6 +22290,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "37952",
+      "doctor": "林盈芳",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "三",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "34008",
+      "doctor": "陳俊賓",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-27",
@@ -17768,6 +22792,200 @@
       "date": "2027-01-28",
       "weekday": "四",
       "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11848",
+      "doctor": "呂賴穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17066",
+      "doctor": "張學倫",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13320",
+      "doctor": "盧俊瑋",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "17775",
+      "doctor": "紀敏慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "11022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "23950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "22064",
+      "doctor": "高珮容",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費",
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "30541",
+      "doctor": "吳明穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "37775",
+      "doctor": "紀敏慧",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "32531",
+      "doctor": "胡倩婷",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "晚間",
+      "code": "33648",
+      "doctor": "鐘文宏",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
       "branch": "林口長庚",
       "session": "上午",
       "code": "10541",
@@ -18001,6 +23219,22 @@
     {
       "date": "2027-01-28",
       "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "18443",
+      "doctor": "吳吉妮",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
       "dept": "風免科",
       "branch": "桃園長庚",
       "session": "上午",
@@ -18019,12 +23253,44 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "上午",
+      "code": "12298",
+      "doctor": "張雅菁",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
       "code": "17952",
       "doctor": "林盈芳",
       "status": "cancelled",
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "11656",
+      "doctor": "江品萱",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-28",
@@ -18128,6 +23394,38 @@
       "dept": "皮膚科",
       "branch": "桃園長庚",
       "session": "下午",
+      "code": "22757",
+      "doctor": "蔡雅雯",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "23648",
+      "doctor": "鐘文宏",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
       "code": "25110",
       "doctor": "黃耀立",
       "status": "open",
@@ -18147,6 +23445,38 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "31039",
+      "doctor": "王芳穎",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "四",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "晚間",
+      "code": "35110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
     {
       "date": "2027-01-28",
