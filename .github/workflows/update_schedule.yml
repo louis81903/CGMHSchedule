@@ -2,9 +2,8 @@ name: Update CGMH Schedule
 
 on:
   schedule:
-    # 台灣時間 (UTC+8) 每天 06:30 與 12:30 自動更新
+    # 台灣時間 (UTC+8) 每天 06:30 自動更新
     - cron: '30 22 * * *'
-    - cron: '30 4 * * *'
   workflow_dispatch:
 
 permissions:
