@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T10:56:05+08:00",
-    "updated_display": "2027/01/01 10:56",
+    "updated_at": "2027-01-02T10:46:51+08:00",
+    "updated_display": "2027/01/02 10:46",
     "timezone": "Asia/Taipei",
-    "total_records": 1645,
+    "total_records": 1671,
     "departments": [
       "風免科",
       "皮膚科"
@@ -23,7 +23,7 @@
         "branch": "基隆長庚",
         "url": "https://register.cgmh.org.tw/Department/2/21800C",
         "ok": true,
-        "count": 52
+        "count": 53
       },
       {
         "label": "台北長庚 風免科",
@@ -47,7 +47,7 @@
         "branch": "桃園長庚",
         "url": "https://register.cgmh.org.tw/Department/5/51800A53V10B",
         "ok": true,
-        "count": 112
+        "count": 114
       },
       {
         "label": "土城醫院 風免科",
@@ -55,7 +55,7 @@
         "branch": "土城醫院",
         "url": "https://register.cgmh.org.tw/Department/V/V1800A",
         "ok": true,
-        "count": 104
+        "count": 109
       },
       {
         "label": "基隆長庚 皮膚科",
@@ -63,7 +63,7 @@
         "branch": "基隆長庚",
         "url": "https://register.cgmh.org.tw/Department/2/23800A",
         "ok": true,
-        "count": 121
+        "count": 123
       },
       {
         "label": "台北長庚 皮膚科",
@@ -71,7 +71,7 @@
         "branch": "台北長庚",
         "url": "https://register.cgmh.org.tw/Department/1/13800A138A0A138B0A",
         "ok": true,
-        "count": 244
+        "count": 246
       },
       {
         "label": "林口長庚 皮膚科",
@@ -79,7 +79,7 @@
         "branch": "林口長庚",
         "url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A",
         "ok": true,
-        "count": 228
+        "count": 231
       },
       {
         "label": "桃園長庚 皮膚科",
@@ -87,7 +87,7 @@
         "branch": "桃園長庚",
         "url": "https://register.cgmh.org.tw/Department/5/53800A",
         "ok": true,
-        "count": 120
+        "count": 122
       },
       {
         "label": "土城醫院 皮膚科",
@@ -95,7 +95,7 @@
         "branch": "土城醫院",
         "url": "https://register.cgmh.org.tw/Department/V/V3800A",
         "ok": true,
-        "count": 136
+        "count": 137
       },
       {
         "label": "桃園長庚 美容醫學中心（皮膚科）",
@@ -103,7 +103,7 @@
         "branch": "桃園長庚",
         "url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B",
         "ok": true,
-        "count": 148
+        "count": 151
       },
       {
         "label": "長庚診所 美容醫學門診（皮膚科）",
@@ -111,7 +111,7 @@
         "branch": "長庚診所",
         "url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A",
         "ok": true,
-        "count": 174
+        "count": 179
       }
     ]
   },
@@ -127,7 +127,7 @@
       "status": "open",
       "substitute": null,
       "notes": [
-        "額滿"
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/2/23800A"
     },
@@ -139,9 +139,11 @@
       "session": "上午",
       "code": "14184",
       "doctor": "羅緯麟",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/2/21800C"
     },
     {
@@ -155,7 +157,7 @@
       "status": "open",
       "substitute": null,
       "notes": [
-        "額滿"
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/2/23800A"
     },
@@ -170,7 +172,7 @@
       "status": "open",
       "substitute": null,
       "notes": [
-        "額滿"
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/1/13800A138A0A138B0A"
     },
@@ -199,7 +201,8 @@
       "substitute": null,
       "notes": [
         "美醫",
-        "自費"
+        "自費",
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
     },
@@ -215,7 +218,8 @@
       "substitute": null,
       "notes": [
         "美醫",
-        "自費"
+        "自費",
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
     },
@@ -275,9 +279,11 @@
       "session": "上午",
       "code": "1Q607",
       "doctor": "伍柏謙",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
     },
     {
@@ -291,7 +297,7 @@
       "status": "open",
       "substitute": null,
       "notes": [
-        "額滿"
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
     },
@@ -316,9 +322,11 @@
       "session": "上午",
       "code": "1Q186",
       "doctor": "吳聲旻",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
     },
     {
@@ -333,7 +341,8 @@
       "substitute": null,
       "notes": [
         "美醫",
-        "自費"
+        "自費",
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
@@ -345,11 +354,12 @@
       "session": "上午",
       "code": "12725",
       "doctor": "莊雅慧",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
       "notes": [
         "美醫",
-        "自費"
+        "自費",
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
@@ -361,9 +371,11 @@
       "session": "上午",
       "code": "11022",
       "doctor": "葛宗昀",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
     },
     {
@@ -377,7 +389,7 @@
       "status": "open",
       "substitute": null,
       "notes": [
-        "額滿"
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
     },
@@ -393,7 +405,8 @@
       "substitute": null,
       "notes": [
         "美醫",
-        "自費"
+        "自費",
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
     },
@@ -418,9 +431,11 @@
       "session": "上午",
       "code": "13936",
       "doctor": "李蒔青",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
     },
     {
@@ -431,9 +446,11 @@
       "session": "上午",
       "code": "12997",
       "doctor": "蕭朝陽",
-      "status": "cancelled",
+      "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "超過掛號開放時間"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
     },
     {
@@ -447,7 +464,7 @@
       "status": "open",
       "substitute": null,
       "notes": [
-        "額滿"
+        "超過掛號開放時間"
       ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
     },
@@ -1015,9 +1032,7 @@
       "doctor": "李華恩",
       "status": "substitute",
       "substitute": "賴玥廷",
-      "notes": [
-        "額滿"
-      ],
+      "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
     },
     {
@@ -1290,7 +1305,9 @@
       "doctor": "顏如劭",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
     },
     {
@@ -1518,7 +1535,9 @@
       "doctor": "張曜宇",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
     },
     {
@@ -2647,7 +2666,9 @@
       "doctor": "黃俊憲",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
     },
     {
@@ -3592,9 +3613,7 @@
       "doctor": "劉烈邦",
       "status": "open",
       "substitute": null,
-      "notes": [
-        "額滿"
-      ],
+      "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
     },
     {
@@ -6247,7 +6266,9 @@
       "doctor": "吳聲旻",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
     },
     {
@@ -16093,7 +16114,9 @@
       "doctor": "莊雅慧",
       "status": "open",
       "substitute": null,
-      "notes": [],
+      "notes": [
+        "額滿"
+      ],
       "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
     },
     {
@@ -23383,6 +23406,372 @@
       "substitute": null,
       "notes": [],
       "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "基隆長庚",
+      "session": "上午",
+      "code": "13589",
+      "doctor": "楊世鈞",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/2/23800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "基隆長庚",
+      "session": "上午",
+      "code": "14184",
+      "doctor": "羅緯麟",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/2/21800C"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "基隆長庚",
+      "session": "上午",
+      "code": "1Q410",
+      "doctor": "翁培鈞",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/2/23800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "台北長庚",
+      "session": "上午",
+      "code": "10541",
+      "doctor": "吳明穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/1/13800A138A0A138B0A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "台北長庚",
+      "session": "下午",
+      "code": "22596",
+      "doctor": "李書豪",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/1/13800A138A0A138B0A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13950",
+      "doctor": "李美青",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "上午",
+      "code": "13563",
+      "doctor": "許仲瑤",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27066",
+      "doctor": "張學倫",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "27443",
+      "doctor": "楊靜宜",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "長庚診所",
+      "session": "下午",
+      "code": "25110",
+      "doctor": "黃耀立",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/B/B2100AB2200A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "林口長庚",
+      "session": "上午",
+      "code": "1Q607",
+      "doctor": "伍柏謙",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "林口長庚",
+      "session": "上午",
+      "code": "14008",
+      "doctor": "陳俊賓",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "林口長庚",
+      "session": "下午",
+      "code": "2Q607",
+      "doctor": "伍柏謙",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/3/33800A338A0A338B0A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "1Q186",
+      "doctor": "吳聲旻",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "12531",
+      "doctor": "胡倩婷",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "12725",
+      "doctor": "莊雅慧",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "11022",
+      "doctor": "葛宗昀",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "10565",
+      "doctor": "蔡昀臻",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/5/51800A53V10B"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "上午",
+      "code": "13764",
+      "doctor": "黃毓惠",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "美醫",
+        "自費"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/5/52L51A52L53A52L54A52L55A52L5DA52L80A52L00A52L00B"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "桃園長庚",
+      "session": "下午",
+      "code": "28094",
+      "doctor": "鄭椿昱",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/5/53800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "土城醫院",
+      "session": "上午",
+      "code": "13936",
+      "doctor": "李蒔青",
+      "status": "open",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "土城醫院",
+      "session": "上午",
+      "code": "12997",
+      "doctor": "蕭朝陽",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "土城醫院",
+      "session": "上午",
+      "code": "10809",
+      "doctor": "謝臻怡",
+      "status": "open",
+      "substitute": null,
+      "notes": [
+        "額滿"
+      ],
+      "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "皮膚科",
+      "branch": "土城醫院",
+      "session": "下午",
+      "code": "20541",
+      "doctor": "吳明穎",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/V/V3800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "土城醫院",
+      "session": "下午",
+      "code": "2Q051",
+      "doctor": "楊曜嘉",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "六",
+      "dept": "風免科",
+      "branch": "土城醫院",
+      "session": "下午",
+      "code": "22997",
+      "doctor": "蕭朝陽",
+      "status": "cancelled",
+      "substitute": null,
+      "notes": [],
+      "source_url": "https://register.cgmh.org.tw/Department/V/V1800A"
     }
   ]
 }
